@@ -1,0 +1,7 @@
+{
+  "name": "Creative Homework Excuse Assistant",
+  "description": "An AI-powered application that generates creative excuses for missing homework and provides a chat coach to help refine your story and practice delivery.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
